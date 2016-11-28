@@ -21,6 +21,6 @@ Columns:
 * __Mentor__ - mentor's login
 * __Student__ - student login
 * __Task__ - task Id = homeWorkNumber * 10 + taskNumber
-* __Points__ - amount of score point student gained for this task accomplishing
+* __Mark__ - amount of score point student gained for this task accomplishing
 * __PR__ - GiHub Pull Request URL
 * __Comment__ - mentor's comment
